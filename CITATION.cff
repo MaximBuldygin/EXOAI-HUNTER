@@ -5,7 +5,7 @@ title: "EXOAI HUNTER: GPU-Accelerated TESS Exoplanet Candidate Detection and Vet
 version: 4.0.0
 date-released: 2026-12-15
 authors:
-  - family-names: "Buzdikin"
+  - family-names: "Buldygin"
     given-names: "Maxim"
 abstract: >-
   EXOAI HUNTER v4.0.0 is an end-to-end GPU-accelerated astrophysical pipeline and
