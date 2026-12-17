@@ -1,0 +1,108 @@
+{
+  "project": "EXOAI_HUNTER",
+  "version": "v4.0.2",
+  "control_word": "РОМА-402 / CLARET-41",
+  "built_utc": "2026-12-17T13:54:02.011656+00:00",
+  "files": [
+    {
+      "path": "CITATION.cff",
+      "bytes": 1388,
+      "sha256": "844ec2a228d147ad955841bd95e5d50abfdb638484b81e41d8205a05c1bb3cc1"
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 1085,
+      "sha256": "9ab88a6e416011b5970535cb3731e55d882eba461a84da60b6e6f806cdb3e015"
+    },
+    {
+      "path": "README.md",
+      "bytes": 6119,
+      "sha256": "7f49dbda95aa84c1b28d68513fb2864e5f50011363f31f051246bac891f65d0c"
+    },
+    {
+      "path": "build_light_exe.py",
+      "bytes": 6233,
+      "sha256": "8e7723dfe0ab43424d9f3bb011069582371b32aa9d2c5ebcd58692788226be20"
+    },
+    {
+      "path": "centroid_check.py",
+      "bytes": 31725,
+      "sha256": "e5b3fe7b26dc8943b8a07f892d0268f216fb0664c000fc0516f73231ea00c01f"
+    },
+    {
+      "path": "deep_check.py",
+      "bytes": 40041,
+      "sha256": "7e7c2203133174c26e02ca04321494d25812a54329e6930900f7acea3c662d6b"
+    },
+    {
+      "path": "exoai_core.py",
+      "bytes": 9421,
+      "sha256": "3f20d0393b7875b1110101394fb732ae4a2694482cc1b621955a80b09c8c1d86"
+    },
+    {
+      "path": "install_and_run.bat",
+      "bytes": 4060,
+      "sha256": "a628323b82341db5cdea8ed4d591ffa8cb5bd9cf07f550c2fce786663765d85c"
+    },
+    {
+      "path": "make_html.py",
+      "bytes": 28803,
+      "sha256": "25c4cef28dbeb62a06c2c18f71025be7447c929ebac87a92f8376dea745e4d7e"
+    },
+    {
+      "path": "make_release_zip.py",
+      "bytes": 5003,
+      "sha256": "2f7578a43732bf9efa41a93388a813a563db74b5a888379aacc3afddd8900e67"
+    },
+    {
+      "path": "planet_hunter_gui.pyw",
+      "bytes": 34964,
+      "sha256": "7d504d9b939b3edf8f607f7e7cf37f4299048149627a58b346248e3cfbd36c89"
+    },
+    {
+      "path": "recheck_all.py",
+      "bytes": 11573,
+      "sha256": "3919782d1ba8aaa8058278516fb90563c4f8f0cca77a5bcabc0fac5d7894fe20"
+    },
+    {
+      "path": "requirements.txt",
+      "bytes": 197,
+      "sha256": "cc45311064915947fd0a85891f00770eaf15126f6399a24e46a498d8cd204dd4"
+    },
+    {
+      "path": "tic_blind_search.py",
+      "bytes": 30115,
+      "sha256": "d2ea7fdd1ba645e5f6c99f6385b7e0e891a554b880fce6b5c7237ab85dbe2f10"
+    },
+    {
+      "path": "train_gold_benchmarks.py",
+      "bytes": 18642,
+      "sha256": "82c5e47770653863a763bbdc09ef7d612bcad4a77d65ed593b5a3b46f123694a"
+    },
+    {
+      "path": "train_v4.py",
+      "bytes": 24768,
+      "sha256": "bc10e29813c07c7b99762a9e6f8f31f4570ca1eefa762d35c4afb682ec1485e2"
+    },
+    {
+      "path": "transit_ensemble_v4.pth",
+      "bytes": 1713205,
+      "sha256": "b1f9815458ec9edba6402f8b18ef4e9522b9808b71109cde3070b01fc391df6a"
+    },
+    {
+      "path": "transit_model_v2.pth",
+      "bytes": 569931,
+      "sha256": "146bce0cdf2cce912f529fda3eec5095c37fe226197e6dcdfbdb598694f5402f"
+    },
+    {
+      "path": "transit_model_v3.pth",
+      "bytes": 569931,
+      "sha256": "146bce0cdf2cce912f529fda3eec5095c37fe226197e6dcdfbdb598694f5402f"
+    },
+    {
+      "path": "transit_model_v4.pth",
+      "bytes": 570827,
+      "sha256": "b82ecc345a0924a626ec3fe592871450c9358f122942cc7706b52c51af9adab9"
+    }
+  ]
+}

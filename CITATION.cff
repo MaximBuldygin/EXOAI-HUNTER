@@ -2,28 +2,32 @@ cff-version: 1.2.0
 message: "If you use EXOAI HUNTER in your astronomical research or ExoFOP-TESS CTOI submissions, please cite it using these metadata."
 type: software
 title: "EXOAI HUNTER: GPU-Accelerated TESS Exoplanet Candidate Detection and Vetting Suite"
-version: 4.0.0
-date-released: 2026-12-15
+version: 4.0.1
+date-released: 2026-12-17
 authors:
-  - family-names: "Buldygin"
+  - family-names: "Buzdikin"
     given-names: "Maxim"
 abstract: >-
-  EXOAI HUNTER v4.0.0 is an end-to-end GPU-accelerated astrophysical pipeline and
-  standalone desktop application for detecting, vetting, and visually inspecting
-  transiting exoplanet candidates in NASA TESS photometry. It combines a two-stage
-  adaptive Box Least Squares (BLS) periodogram search, the TransitNet v4 1D
-  convolutional neural network (91.3% validation accuracy), parallel cross-matching
-  against 13 astronomical catalogs (NASA Exoplanet Archive, TESS TOI/CTOI, TESS EB,
-  ESA Gaia DR3 NSS/RUWE, SIMBAD, VSX, WDS, ZTF, Kepler KOI, K2 EPIC, ASAS-SN),
-  5-panel transit shape diagnostics, and TESS Target Pixel File (TPF) difference
-  centroid vetting.
+  EXOAI HUNTER v4.0.1 (CLARET-41) is an end-to-end GPU-accelerated astrophysical pipeline
+  and desktop application for detecting, vetting, and visually inspecting transiting
+  exoplanet candidates in NASA TESS photometry. It combines a two-stage adaptive Box Least
+  Squares (BLS) periodogram search, the TransitNet v4 1D convolutional neural network with
+  Claret (2017) quadratic limb-darkening physics and Active Learning, a ping-sorted mirror
+  failover router across 17 astronomical archives (13 core catalogs plus ESA Gaia DR4,
+  ESA CHEOPS, PLATO Input Catalogue PIC 2.2, and ESO NGTS), TICv8 photometric contamination
+  deblending (contratio), unified candidate deduplication (verified_registry.csv), and
+  multi-sector TESS Target Pixel File (TPF) difference centroid vetting.
 keywords:
   - exoplanets
   - TESS
   - transit photometry
+  - claret limb darkening
   - deep learning
   - convolutional neural networks
-  - astrophysics
+  - Gaia DR4
+  - CHEOPS
+  - PLATO
+  - NGTS
   - centroid vetting
   - Python
 license: MIT
