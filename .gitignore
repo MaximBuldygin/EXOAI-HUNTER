@@ -1,32 +1,17 @@
-# Python & кэши
 __pycache__/
 *.py[cod]
-*$py.class
-venv/
-env/
-build/
-dist/
-*.spec
-
-# Локальные кэши данных TESS / MAST / VizieR
-tpf_cache/
-fits_cache/
-spz_cache/
+*.tmp
+*.part
+.venv*/
+venv*/
+results/
+*_cache/
 deep_plots/
-_OLD_BACKUP/
-results/api_cache/
-coords_cache.json
-recheck_10bases_cache.json
-tic_meta_cache.json
-scanned_tics.txt
-
-# Старые модели, датасеты и локальные сборки
-train_v3.py
-dataset_v3.npz
-dataset_v4.npz
-transit_model_v2.pth
-transit_model_v3.pth
-PlanetHunter.exe
-build_exe.bat
-make_release_zip.py
+centroid_plots/
+flare_plots/
+mcmc_plots/
+submission_packs/
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm
 *.zip
