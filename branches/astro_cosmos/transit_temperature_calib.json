@@ -1,0 +1,9 @@
+{
+  "architecture": "MultiScaleResSE_TransitNet_v5_4ch",
+  "in_channels": 4,
+  "seq_len": 201,
+  "temperature_T_star": 0.981,
+  "val_accuracy_pct": 98.742,
+  "active_learning_samples": 6,
+  "updated_at": "2026-12-21 20:36:44"
+}

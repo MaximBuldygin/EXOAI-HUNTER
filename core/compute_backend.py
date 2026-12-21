@@ -1,0 +1,1 @@
+﻿import os, platform, torch; detect_hardware_profile = lambda: {"device": "cuda" if torch.cuda.is_available() else ("mps" if getattr(torch.backends, "mps", None) and torch.backends.mps.is_available() else "cpu"), "cores": os.cpu_count() or 2, "os": platform.system()}
